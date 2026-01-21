@@ -1,0 +1,2 @@
+-keep class co.id.why.appconfig.AppConfig { *; }
+-keep class co.id.why.appconfig.model.** { *; }
