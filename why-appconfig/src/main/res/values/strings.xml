@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Why AppConfig</string>
+    <string name="config_title">Application Config</string>
+    <string name="config_desc">Buka layar konfigurasi internal</string>
+    <string name="back">Kembali</string>
+    <string name="api_base_url">API Base URL</string>
+    <string name="api_base_url_desc">Menu untuk merubah base url endpoint environment DEV, SIT, atau UAT</string>
+    <string name="exceptions_log">Exceptions Log</string>
+    <string name="exceptions_log_desc">Menu untuk melihat list exceptions atau error pada aplikasi</string>
+    <string name="exception_detail">Exception Detail</string>
+    <string name="refresh">Refresh</string>
+    <string name="delete_all">Hapus Semua</string>
+    <string name="empty">Kosong</string>
+    <string name="no_data_stored">Tidak ada data tersimpan</string>
+    <string name="share">Bagikan</string>
+    <string name="copy">Salin</string>
+    <string name="copied_to_clipboard">Tersalin ke clipboard</string>
+    <string name="data_not_available">Data tidak tersedia</string>
+    <string name="stacktrace">Stacktrace</string>
+    <string name="share_exception_log">Bagikan Exception Log</string>
+    <string name="base_url_settings">Base URL Settings</string>
+    <string name="current_base_url">Current Base URL:</string>
+    <string name="environment">Environment</string>
+    <string name="custom_url">Custom URL</string>
+    <string name="enter_custom_url">Enter custom URL</string>
+    <string name="save_config">Simpan Konfigurasi</string>
+</resources>
